@@ -208,7 +208,7 @@ struct ContentView: View {
     private func copy(_ text: String) {
         UIPasteboard.general.string = text
         withAnimation { copied = text }
-        Task {
+        Task { @MainActor in
             try? await Task.sleep(for: .seconds(1.5))
             withAnimation { copied = nil }
         }

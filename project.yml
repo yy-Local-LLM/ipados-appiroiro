@@ -1,0 +1,484 @@
+# このファイルは tools/generate.py で生成されています
+name: AppIroiro
+options:
+  bundleIdPrefix: com.example.appiroiro
+  deploymentTarget:
+    iOS: "17.0"
+  createIntermediateGroups: true
+  developmentLanguage: ja
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    TARGETED_DEVICE_FAMILY: "1,2"
+    GENERATE_INFOPLIST_FILE: YES
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    CODE_SIGN_STYLE: Automatic
+    ENABLE_PREVIEWS: YES
+    INFOPLIST_KEY_UILaunchScreen_Generation: YES
+    INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+    INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents: YES
+    INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone: "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"
+    INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad: "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"
+targets:
+  TodoFlow:
+    type: application
+    platform: iOS
+    sources:
+      - path: Apps/TodoFlow
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.appiroiro.todoflow
+        INFOPLIST_KEY_CFBundleDisplayName: "タスク"
+  HabitGrid:
+    type: application
+    platform: iOS
+    sources:
+      - path: Apps/HabitGrid
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.appiroiro.habitgrid
+        INFOPLIST_KEY_CFBundleDisplayName: "習慣"
+  FocusTimer:
+    type: application
+    platform: iOS
+    sources:
+      - path: Apps/FocusTimer
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.appiroiro.focustimer
+        INFOPLIST_KEY_CFBundleDisplayName: "集中"
+  MemoPad:
+    type: application
+    platform: iOS
+    sources:
+      - path: Apps/MemoPad
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.appiroiro.memopad
+        INFOPLIST_KEY_CFBundleDisplayName: "メモ"
+  Kanban:
+    type: application
+    platform: iOS
+    sources:
+      - path: Apps/Kanban
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.appiroiro.kanban
+        INFOPLIST_KEY_CFBundleDisplayName: "かんばん"
+  Kakeibo:
+    type: application
+    platform: iOS
+    sources:
+      - path: Apps/Kakeibo
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.appiroiro.kakeibo
+        INFOPLIST_KEY_CFBundleDisplayName: "家計簿"
+  Warikan:
+    type: application
+    platform: iOS
+    sources:
+      - path: Apps/Warikan
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.appiroiro.warikan
+        INFOPLIST_KEY_CFBundleDisplayName: "割り勘"
+  LoanCalc:
+    type: application
+    platform: iOS
+    sources:
+      - path: Apps/LoanCalc
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.appiroiro.loancalc
+        INFOPLIST_KEY_CFBundleDisplayName: "ローン計算"
+  SubsTracker:
+    type: application
+    platform: iOS
+    sources:
+      - path: Apps/SubsTracker
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.appiroiro.substracker
+        INFOPLIST_KEY_CFBundleDisplayName: "サブスク"
+  WaterLog:
+    type: application
+    platform: iOS
+    sources:
+      - path: Apps/WaterLog
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.appiroiro.waterlog
+        INFOPLIST_KEY_CFBundleDisplayName: "水分記録"
+  BodyCalc:
+    type: application
+    platform: iOS
+    sources:
+      - path: Apps/BodyCalc
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.appiroiro.bodycalc
+        INFOPLIST_KEY_CFBundleDisplayName: "からだ計算"
+  Breathe:
+    type: application
+    platform: iOS
+    sources:
+      - path: Apps/Breathe
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.appiroiro.breathe
+        INFOPLIST_KEY_CFBundleDisplayName: "ブリーズ"
+  MoodDiary:
+    type: application
+    platform: iOS
+    sources:
+      - path: Apps/MoodDiary
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.appiroiro.mooddiary
+        INFOPLIST_KEY_CFBundleDisplayName: "きもち日記"
+  Countdown:
+    type: application
+    platform: iOS
+    sources:
+      - path: Apps/Countdown
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.appiroiro.countdown
+        INFOPLIST_KEY_CFBundleDisplayName: "あと何日"
+  RecipeBox:
+    type: application
+    platform: iOS
+    sources:
+      - path: Apps/RecipeBox
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.appiroiro.recipebox
+        INFOPLIST_KEY_CFBundleDisplayName: "レシピ帳"
+  ShoppingList:
+    type: application
+    platform: iOS
+    sources:
+      - path: Apps/ShoppingList
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.appiroiro.shoppinglist
+        INFOPLIST_KEY_CFBundleDisplayName: "買い物"
+  BookLog:
+    type: application
+    platform: iOS
+    sources:
+      - path: Apps/BookLog
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.appiroiro.booklog
+        INFOPLIST_KEY_CFBundleDisplayName: "読書記録"
+  PlantCare:
+    type: application
+    platform: iOS
+    sources:
+      - path: Apps/PlantCare
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.appiroiro.plantcare
+        INFOPLIST_KEY_CFBundleDisplayName: "水やり帳"
+  Tango:
+    type: application
+    platform: iOS
+    sources:
+      - path: Apps/Tango
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.appiroiro.tango
+        INFOPLIST_KEY_CFBundleDisplayName: "単語帳"
+  QuizJapan:
+    type: application
+    platform: iOS
+    sources:
+      - path: Apps/QuizJapan
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.appiroiro.quizjapan
+        INFOPLIST_KEY_CFBundleDisplayName: "ご当地クイズ"
+  SciCalc:
+    type: application
+    platform: iOS
+    sources:
+      - path: Apps/SciCalc
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.appiroiro.scicalc
+        INFOPLIST_KEY_CFBundleDisplayName: "関数電卓"
+  UnitConverter:
+    type: application
+    platform: iOS
+    sources:
+      - path: Apps/UnitConverter
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.appiroiro.unitconverter
+        INFOPLIST_KEY_CFBundleDisplayName: "単位変換"
+  LapWatch:
+    type: application
+    platform: iOS
+    sources:
+      - path: Apps/LapWatch
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.appiroiro.lapwatch
+        INFOPLIST_KEY_CFBundleDisplayName: "ストップウォッチ"
+  QRMaker:
+    type: application
+    platform: iOS
+    sources:
+      - path: Apps/QRMaker
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.appiroiro.qrmaker
+        INFOPLIST_KEY_CFBundleDisplayName: "QRメーカー"
+        INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription: "作品を写真ライブラリに保存するために使用します"
+  PassGen:
+    type: application
+    platform: iOS
+    sources:
+      - path: Apps/PassGen
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.appiroiro.passgen
+        INFOPLIST_KEY_CFBundleDisplayName: "パスワード生成"
+  WorldClock:
+    type: application
+    platform: iOS
+    sources:
+      - path: Apps/WorldClock
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.appiroiro.worldclock
+        INFOPLIST_KEY_CFBundleDisplayName: "世界時計"
+  Morse:
+    type: application
+    platform: iOS
+    sources:
+      - path: Apps/Morse
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.appiroiro.morse
+        INFOPLIST_KEY_CFBundleDisplayName: "モールス"
+        INFOPLIST_KEY_NSCameraUsageDescription: "モールス信号をライトで点滅させるために使用します"
+  Roulette:
+    type: application
+    platform: iOS
+    sources:
+      - path: Apps/Roulette
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.appiroiro.roulette
+        INFOPLIST_KEY_CFBundleDisplayName: "ルーレット"
+  TallyCounter:
+    type: application
+    platform: iOS
+    sources:
+      - path: Apps/TallyCounter
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.appiroiro.tallycounter
+        INFOPLIST_KEY_CFBundleDisplayName: "カウンター"
+  CompassLevel:
+    type: application
+    platform: iOS
+    sources:
+      - path: Apps/CompassLevel
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.appiroiro.compasslevel
+        INFOPLIST_KEY_CFBundleDisplayName: "コンパス"
+        INFOPLIST_KEY_NSLocationWhenInUseUsageDescription: "真北の方位と現在地の座標を表示するために使用します"
+  TextCounter:
+    type: application
+    platform: iOS
+    sources:
+      - path: Apps/TextCounter
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.appiroiro.textcounter
+        INFOPLIST_KEY_CFBundleDisplayName: "文字数カウント"
+  BaseConverter:
+    type: application
+    platform: iOS
+    sources:
+      - path: Apps/BaseConverter
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.appiroiro.baseconverter
+        INFOPLIST_KEY_CFBundleDisplayName: "進数変換"
+  ColorLab:
+    type: application
+    platform: iOS
+    sources:
+      - path: Apps/ColorLab
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.appiroiro.colorlab
+        INFOPLIST_KEY_CFBundleDisplayName: "ColorLab"
+  Sketchbook:
+    type: application
+    platform: iOS
+    sources:
+      - path: Apps/Sketchbook
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.appiroiro.sketchbook
+        INFOPLIST_KEY_CFBundleDisplayName: "スケッチブック"
+        INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription: "作品を写真ライブラリに保存するために使用します"
+  PixelArt:
+    type: application
+    platform: iOS
+    sources:
+      - path: Apps/PixelArt
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.appiroiro.pixelart
+        INFOPLIST_KEY_CFBundleDisplayName: "ドット絵"
+        INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription: "作品を写真ライブラリに保存するために使用します"
+  Spirograph:
+    type: application
+    platform: iOS
+    sources:
+      - path: Apps/Spirograph
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.appiroiro.spirograph
+        INFOPLIST_KEY_CFBundleDisplayName: "スピログラフ"
+        INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription: "作品を写真ライブラリに保存するために使用します"
+  Metronome:
+    type: application
+    platform: iOS
+    sources:
+      - path: Apps/Metronome
+    info:
+      path: Apps/Metronome/Info.plist
+      properties:
+        UIBackgroundModes: [audio]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.appiroiro.metronome
+        INFOPLIST_KEY_CFBundleDisplayName: "メトロノーム"
+  PianoPad:
+    type: application
+    platform: iOS
+    sources:
+      - path: Apps/PianoPad
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.appiroiro.pianopad
+        INFOPLIST_KEY_CFBundleDisplayName: "ピアノ"
+  LifeGame:
+    type: application
+    platform: iOS
+    sources:
+      - path: Apps/LifeGame
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.appiroiro.lifegame
+        INFOPLIST_KEY_CFBundleDisplayName: "ライフゲーム"
+  Fractal:
+    type: application
+    platform: iOS
+    sources:
+      - path: Apps/Fractal
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.appiroiro.fractal
+        INFOPLIST_KEY_CFBundleDisplayName: "フラクタル"
+        INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription: "作品を写真ライブラリに保存するために使用します"
+  Reversi:
+    type: application
+    platform: iOS
+    sources:
+      - path: Apps/Reversi
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.appiroiro.reversi
+        INFOPLIST_KEY_CFBundleDisplayName: "リバーシ"
+  Gomoku:
+    type: application
+    platform: iOS
+    sources:
+      - path: Apps/Gomoku
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.appiroiro.gomoku
+        INFOPLIST_KEY_CFBundleDisplayName: "五目並べ"
+  Sudoku:
+    type: application
+    platform: iOS
+    sources:
+      - path: Apps/Sudoku
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.appiroiro.sudoku
+        INFOPLIST_KEY_CFBundleDisplayName: "数独"
+  MemoryMatch:
+    type: application
+    platform: iOS
+    sources:
+      - path: Apps/MemoryMatch
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.appiroiro.memorymatch
+        INFOPLIST_KEY_CFBundleDisplayName: "神経衰弱"
+  SlidePuzzle:
+    type: application
+    platform: iOS
+    sources:
+      - path: Apps/SlidePuzzle
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.appiroiro.slidepuzzle
+        INFOPLIST_KEY_CFBundleDisplayName: "スライドパズル"
+  SnakeGame:
+    type: application
+    platform: iOS
+    sources:
+      - path: Apps/SnakeGame
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.appiroiro.snakegame
+        INFOPLIST_KEY_CFBundleDisplayName: "ヘビゲーム"
+  BrickBash:
+    type: application
+    platform: iOS
+    sources:
+      - path: Apps/BrickBash
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.appiroiro.brickbash
+        INFOPLIST_KEY_CFBundleDisplayName: "ブロック崩し"
+  ReflexLab:
+    type: application
+    platform: iOS
+    sources:
+      - path: Apps/ReflexLab
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.appiroiro.reflexlab
+        INFOPLIST_KEY_CFBundleDisplayName: "反射神経ラボ"
+  DiceBox:
+    type: application
+    platform: iOS
+    sources:
+      - path: Apps/DiceBox
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.appiroiro.dicebox
+        INFOPLIST_KEY_CFBundleDisplayName: "ダイス"
+  ScoreBoard:
+    type: application
+    platform: iOS
+    sources:
+      - path: Apps/ScoreBoard
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.appiroiro.scoreboard
+        INFOPLIST_KEY_CFBundleDisplayName: "スコアボード"

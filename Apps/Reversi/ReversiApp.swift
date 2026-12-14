@@ -308,7 +308,7 @@ struct ContentView: View {
         let snapshot = board
         let stone = turn
         let level = difficulty
-        Task {
+        Task { @MainActor in
             try? await Task.sleep(for: .milliseconds(450))
             let move = await Task.detached { AI.bestMove(snapshot, for: stone, difficulty: level) }.value
             await MainActor.run {

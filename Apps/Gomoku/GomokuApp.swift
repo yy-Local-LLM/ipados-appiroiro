@@ -226,7 +226,7 @@ struct ContentView: View {
         if vsCPU && turn == .white { return }
         place(Point(r: r, c: c))
         if vsCPU && winner == nil && !draw {
-            Task {
+            Task { @MainActor in
                 try? await Task.sleep(for: .milliseconds(300))
                 place(GomokuAI.bestMove(board, for: .white))
             }
