@@ -30,6 +30,12 @@ enum Mirror: String, CaseIterable, Identifiable {
 /// 0xRRGGBBAA を保持 (0 = 透明)
 typealias PixelColor = UInt32
 
+/// 0...1 の色成分を 0...255 に変換。
+/// UInt32 の extension 内では min/max が UInt32.min/.max として解釈されるため、外に定義している。
+private func channelByte(_ v: CGFloat) -> UInt32 {
+    UInt32(Swift.max(0, Swift.min(255, (v * 255).rounded())))
+}
+
 extension PixelColor {
     var color: Color {
         Color(red: Double((self >> 24) & 0xFF) / 255, green: Double((self >> 16) & 0xFF) / 255,
@@ -39,8 +45,7 @@ extension PixelColor {
     init(_ color: Color) {
         var r: CGFloat = 0, g: CGFloat = 0, b: CGFloat = 0, a: CGFloat = 0
         UIColor(color).getRed(&r, green: &g, blue: &b, alpha: &a)
-        let ri = UInt32(max(0, min(255, r * 255))), gi = UInt32(max(0, min(255, g * 255)))
-        let bi = UInt32(max(0, min(255, b * 255))), ai = UInt32(max(0, min(255, a * 255)))
+        let ri = channelByte(r), gi = channelByte(g), bi = channelByte(b), ai = channelByte(a)
         self = (ri << 24) | (gi << 16) | (bi << 8) | ai
     }
 }
